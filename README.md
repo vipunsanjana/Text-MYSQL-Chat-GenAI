@@ -1,6 +1,3 @@
-# 📄 README.md
-
-```md
 # 🚀 Text-to-SQL AI API
 
 An AI-powered FastAPI backend that converts natural language questions into SQL queries, executes them on a database, and returns both SQL results and human-readable answers.
